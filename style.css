@@ -1,0 +1,50 @@
+ /*Pictures*/
+ .gallery img{
+    width: 100%;
+}
+/*sub-headings*/
+h2{
+    font-family: Impact, fantasy;
+    text-align: center;
+    font-size: 30px;
+    color: cornflowerblue;
+    font-style: oblique;
+} 
+
+/*sub-subsections*/
+h4{
+    font-family: Impact, fantasy;
+    font-size: 20px;
+    color: cornflowerblue;
+    font-style: oblique;
+}
+/*menu*/
+#menu{
+    width: 100%;
+    height: 40px;
+    background-color: cornflowerblue;
+    padding-top: 12px;
+}
+
+/*menu-A*/
+#menu a{
+    color: #ffffff;
+    font-family: helvetica , sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 800;
+
+    padding-left: 20px;
+    padding-right:20px;
+}
+#menu a:hover{
+    color: #5077bd;
+}
+/*Paragraphs*/
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
